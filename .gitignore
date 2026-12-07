@@ -1,0 +1,16 @@
+gitignore
+
+# Dados pesados e tabelas
+*.parquet
+*.csv
+*.xlsx
+
+#Logs e saidas temporarias
+*.log
+*.txt
+
+# Ambiente virtual e cache Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
